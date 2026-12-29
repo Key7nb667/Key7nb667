@@ -27,14 +27,6 @@
 - ✨ 喜欢从一点微小的交互出发，把想法打磨成真正能用的产品
 - 🎯 信条：**从「能写代码」到「能交付产品」**
 
-```python
-class Night7:
-    name   = "夜七 NIGHT7"
-    lab    = "NIGHT7 LAB"
-    focus  = ("AI Tools", "Android", "Web", "Automation")
-    motto  = "Build things that actually get used."
-```
-
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🧰 技术栈
@@ -98,27 +90,6 @@ class Night7:
 </table>
 
 > 🌌 另外还在持续打磨一些个人自用的工具与实验 —— 它们留在私有仓库里，等打磨成熟的那天再见。
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## 📊 GitHub 数据
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuujj100&amp;theme=tokyonight" width="100%" alt="profile details"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uuujj100&amp;theme=tokyonight" width="49%" alt="stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uuujj100&amp;theme=tokyonight" width="49%" alt="languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=uuujj100&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;stroke=30363D&amp;ring=70A5FD&amp;fire=F472B6&amp;currStreakLabel=67E8F9&amp;sideLabels=C9D1D9&amp;dates=6E7681" width="96%" alt="streak stats"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=uuujj100&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=0D1117&amp;color=C9D1D9&amp;line=70A5FD&amp;point=F472B6&amp;area=true&amp;area_color=8B5CF6&amp;title_color=67E8F9" width="100%" alt="activity graph"/>
-</div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
