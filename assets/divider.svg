@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="28" viewBox="0 0 1280 28" fill="none" role="img" aria-label="animated aurora divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="14" x2="1280" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#22D3EE" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.95"/>
+      <stop offset="0.82" stop-color="#F472B6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="comet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.25" stop-color="#67E8F9" stop-opacity="0.95"/>
+      <stop offset="0.6" stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="13" width="1280" height="2" rx="1" fill="url(#line)"/>
+  <g>
+    <ellipse cx="0" cy="14" rx="26" ry="9" fill="url(#comet)">
+      <animate attributeName="cx" values="-30;1310;-30" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="-18" cy="14" r="2.4" fill="#FFFFFF">
+      <animate attributeName="cx" values="-48;1292;-48" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <circle cx="640" cy="14" r="2.2" fill="#C4B5FD">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
